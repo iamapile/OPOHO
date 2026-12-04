@@ -2,7 +2,7 @@
 
 A 3D game about the flat at 57 Opoho Road, Dunedin North. Keep the house warm, feed Reggie, and don't wake B-man.
 
-**Play it:** https://iamapile.github.io/opoho/
+**Play it:** https://iamapile.github.io/OPOHO/
 
 It runs in the browser on phones and laptops. Graphics & settings on the title screen has low, medium and high quality.
 
